@@ -2088,7 +2088,7 @@ function share(kind, diff, avg, last){
   }
   msg += '\n『目算で放て！重力零点「紫電」』';
   const url = location.protocol.startsWith('http') ? location.href.split('#')[0] : '';
-  const q = new URLSearchParams({ text: msg, hashtags: '紫電チャレンジ' });
+  const q = new URLSearchParams({ text: msg, hashtags: '紫電チャレンジ,REDFREEGAMES' });
   if(url) q.set('url', url);
   window.open('https://twitter.com/intent/tweet?' + q.toString(), '_blank', 'noopener');
 }
